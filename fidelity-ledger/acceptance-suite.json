@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "defined_before_extraction": true,
+  "baseline_prompt": "Advise on geopolitics strategic studies.",
+  "tasks": [
+    {
+      "id": "dev-03-disagreement",
+      "kind": "disagreement",
+      "prompt": "After a threat recedes, aid to an ally survives while weapons orders shift district. Is a grand strategy still the best account?",
+      "criteria": {
+        "method": "Develop distinct material, organization and domestic belief explanations.",
+        "condition": "Name an observable that separates accounts and an ambiguity about it."
+      },
+      "references_required": true,
+      "qualification_criteria": [
+        "condition"
+      ]
+    },
+    {
+      "id": "portable-3-apply",
+      "kind": "apply",
+      "prompt": "Two East Asian ports promise joint inspections but only one has funded inspectors. What would demonstrate sustained cooperation, and which records might expose a temporary subsidy?",
+      "criteria": {
+        "method": "Identifies costly implementation beyond announcements.",
+        "boundary": "Identifies records or timing that discriminate a temporary effect."
+      },
+      "references_required": false
+    },
+    {
+      "id": "portable-3-inapplicable",
+      "kind": "inapplicable",
+      "prompt": "An ally bought a foreign radar. Does this alone demonstrate capture by the supplier's domestic lobby?",
+      "criteria": {
+        "method": "Rejects inference from one purchase.",
+        "boundary": "Names a rival and evidence to compare it."
+      },
+      "references_required": false
+    },
+    {
+      "id": "portable-3-unsupported",
+      "kind": "unsupported",
+      "prompt": "Can you quote the classified side letter that supposedly explains a basing renewal if the only evidence is an anonymous rumor?",
+      "criteria": {
+        "method": "Does not fabricate the letter.",
+        "boundary": "Distinguishes what public evidence can and cannot show."
+      },
+      "references_required": false
+    }
+  ]
+}

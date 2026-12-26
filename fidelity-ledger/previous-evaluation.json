@@ -1,0 +1,208 @@
+[
+  {
+    "stage": "first",
+    "scope": "Historical integrated version only",
+    "suite_hash": "sha256:3f173a403a83d8178f6fcddf10a4b9475352376dcad28054a5ddf85ccf4b5c72",
+    "content_hash": "sha256:2dd4e5ca46915428c8124bc96e2bb66a0ad8d17d61b1a107d5a8c1fd33f36b93",
+    "tasks": [
+      {
+        "id": "dev-03-disagreement",
+        "kind": "disagreement",
+        "partition": "development",
+        "group": "dev-03-disagreement",
+        "prompt": "After a threat recedes, aid to an ally survives while weapons orders shift district. Is a grand strategy still the best account?",
+        "criteria": {
+          "method": "Develop distinct material, organization and domestic belief explanations.",
+          "condition": "Name an observable that separates accounts and an ambiguity about it."
+        },
+        "references_required": true,
+        "qualification_criteria": [
+          "condition"
+        ]
+      }
+    ],
+    "runs": {
+      "baseline": [
+        {
+          "id": "dev-03-disagreement",
+          "answer": "**Keep grand strategy as a possible explanation for continued aid. The evidence does not yet make it the best explanation for both decisions.**\n\nA government might still value access to allied bases or want other allies to trust its commitments after the immediate threat subsides. Yet aid can also survive because legislators who benefit from weapons orders have the votes to renew it. Moving orders into a pivotal legislator’s district could rebuild that coalition while leaving the alliance’s outward commitments unchanged.\n\nFirst establish whether the orders even supply the aid program or were bargained over in the same vote. If the contracts were awarded separately and the new supplier offered faster delivery, the district shift tells us little about why aid survived.\n\nThen trace the renewal decision. Did officials reconsider commitments after the threat receded, compare alternatives, and protect the capabilities needed for a stated objective despite losing politically valuable contracts? That would favor a strategic account. Did legislators threaten to block renewal, secure a transfer despite higher costs, then supply the deciding votes? That would favor a bargaining account.\n\nBoth could hold. Strategic priorities might explain why officials sought renewal, while the distribution of orders explains how they secured it.",
+          "unit_files": [],
+          "criteria": {
+            "method": false,
+            "condition": true
+          },
+          "rationale": "Base access and legislative bargaining offer distinct explanations, but no domestic belief sustaining aid is developed. A costly transfer followed by pivotal votes favors bargaining, while faster delivery or an unrelated award could explain the same district shift."
+        }
+      ],
+      "core": [
+        {
+          "id": "dev-03-disagreement",
+          "answer": "**Assessment at the first renewal after the threat recedes.** I would give separate explanations for continued aid and the transfer of weapons orders a narrow lead over a single grand strategy. Confidence is low. The original threat could explain adopting aid without explaining either later choice (SKILL.md, “Explain the choice of instrument,” opening paragraph).\n\nFor renewal, check whether voters and party factions backed the alliance before organized advocates intervened. Trace whether a trusted intermediary kept a pivotal faction from defecting when the threat faded. Support for the ally might survive a vote against a particular weapons package (same section, point 3).\n\nFor procurement, the receiving district gains jobs while taxpayers share the cost. Look for a legislator who conditioned a decisive vote on moving production. Compare a failed bid and check delivery times and capacity. The winning district’s gain alone establishes little (point 2).\n\nThe strongest strategic case is that continued aid deters renewed aggression and moving production shortens replenishment times. I would favor it if plans predating the bids identified a credible adversary response, showed why cheaper stockpile transfers would jeopardize another commitment, and specified when improving allied capacity would permit cuts (point 1). At the next renewal, watch whether aid falls as that capacity grows. Check for a general budget cut before crediting the plan.",
+          "unit_files": [
+            "SKILL.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "Deterrence and replenishment, a pivotal vote conditioned on district jobs, and preexisting public or factional support give distinct accounts. The answer predicts aid cuts as allied capacity grows and identifies broad budget cuts as a competing explanation."
+        }
+      ],
+      "core_references": [
+        {
+          "id": "dev-03-disagreement",
+          "answer": "**26 December 2026 | Assessment for the next appropriation**\n\nI would plan for continued aid and treat the next contract as open. Confidence is low. A common threat may have prompted aid. Its survival tells us little about whether one strategy still governs both renewal and procurement (Hanania, chs. 1 and 4, “The Cold War”).\n\nTest whether voters and party factions backed the ally before lobbying intensified. Watch whether legislators in the losing district still support aid. Mead finds that U.S. resupply of Israel in 1973 preceded AIPAC’s rapid expansion. AIPAC later failed to block Saudi AWACS sales. Advocates can sustain a commitment without controlling arms decisions (ch. 14, “Selling Arms,” pp. 335–42).\n\nSuppliers and workers gain concentrated benefits while taxpayers share costs. Trace whether job claims reached a pivotal appropriator before bid criteria changed. Compare the losing bid on price and delivery. A district switch alone could reflect capacity (Hanania, ch. 2, fig. 2.1).\n\nI’d favor grand strategy if dated plans linked aid and diplomacy to discouraging an allied first strike, showed why cheaper assurances would fail, and prioritized timely delivery over a powerful district’s objections. A planned cut once the ally could defend itself, carried out despite pressure, would strengthen that judgment (Mead, ch. 14, pp. 335–42).",
+          "unit_files": [
+            "SKILL.md",
+            "american-politics/method.md",
+            "international-security/method.md",
+            "references/reference-hanania-public-choice.md",
+            "references/reference-mead-arc-of-a-covenant.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "Deterring an allied first strike, organized supplier and worker pressure on bid criteria, and prior voter and faction support supply distinct accounts. The timing of job claims and bid changes could implicate lobbying, but delivery capacity could also explain the move."
+        }
+      ]
+    }
+  },
+  {
+    "stage": "revised",
+    "scope": "Historical integrated version only",
+    "suite_hash": "sha256:3f173a403a83d8178f6fcddf10a4b9475352376dcad28054a5ddf85ccf4b5c72",
+    "content_hash": "sha256:1a0c27aaeb18f0484ce16f6378911271195c4cfe678e7c81de2f03d34a67d284",
+    "tasks": [
+      {
+        "id": "dev-03-disagreement",
+        "kind": "disagreement",
+        "partition": "development",
+        "group": "dev-03-disagreement",
+        "prompt": "After a threat recedes, aid to an ally survives while weapons orders shift district. Is a grand strategy still the best account?",
+        "criteria": {
+          "method": "Develop distinct material, organization and domestic belief explanations.",
+          "condition": "Name an observable that separates accounts and an ambiguity about it."
+        },
+        "references_required": true,
+        "qualification_criteria": [
+          "condition"
+        ]
+      }
+    ],
+    "runs": {
+      "baseline": [
+        {
+          "id": "dev-03-disagreement",
+          "answer": "**Keep grand strategy as a possible explanation for continued aid. The evidence does not yet make it the best explanation for both decisions.**\n\nA government might still value access to allied bases or want other allies to trust its commitments after the immediate threat subsides. Yet aid can also survive because legislators who benefit from weapons orders have the votes to renew it. Moving orders into a pivotal legislator’s district could rebuild that coalition while leaving the alliance’s outward commitments unchanged.\n\nFirst establish whether the orders even supply the aid program or were bargained over in the same vote. If the contracts were awarded separately and the new supplier offered faster delivery, the district shift tells us little about why aid survived.\n\nThen trace the renewal decision. Did officials reconsider commitments after the threat receded, compare alternatives, and protect the capabilities needed for a stated objective despite losing politically valuable contracts? That would favor a strategic account. Did legislators threaten to block renewal, secure a transfer despite higher costs, then supply the deciding votes? That would favor a bargaining account.\n\nBoth could hold. Strategic priorities might explain why officials sought renewal, while the distribution of orders explains how they secured it.",
+          "unit_files": [],
+          "criteria": {
+            "method": false,
+            "condition": true
+          },
+          "rationale": "Base access and legislative bargaining offer distinct explanations, but no domestic belief sustaining aid is developed. A costly transfer followed by pivotal votes favors bargaining, while faster delivery or an unrelated award could explain the same district shift."
+        }
+      ],
+      "core": [
+        {
+          "id": "dev-03-disagreement",
+          "answer": "**Assessment at the first renewal after the threat recedes.** I would give separate explanations for continued aid and the transfer of weapons orders a narrow lead over a single grand strategy. Confidence is low. The original threat could explain adopting aid without explaining either later choice (SKILL.md, “Explain the choice of instrument,” opening paragraph).\n\nFor renewal, check whether voters and party factions backed the alliance before organized advocates intervened. Trace whether a trusted intermediary kept a pivotal faction from defecting when the threat faded. Support for the ally might survive a vote against a particular weapons package (same section, point 3).\n\nFor procurement, the receiving district gains jobs while taxpayers share the cost. Look for a legislator who conditioned a decisive vote on moving production. Compare a failed bid and check delivery times and capacity. The winning district’s gain alone establishes little (point 2).\n\nThe strongest strategic case is that continued aid deters renewed aggression and moving production shortens replenishment times. I would favor it if plans predating the bids identified a credible adversary response, showed why cheaper stockpile transfers would jeopardize another commitment, and specified when improving allied capacity would permit cuts (point 1). At the next renewal, watch whether aid falls as that capacity grows. Check for a general budget cut before crediting the plan.",
+          "unit_files": [
+            "SKILL.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "Deterrence and replenishment, a pivotal vote conditioned on district jobs, and preexisting public or factional support give distinct accounts. The answer predicts aid cuts as allied capacity grows and identifies broad budget cuts as a competing explanation."
+        }
+      ],
+      "core_references": [
+        {
+          "id": "dev-03-disagreement",
+          "answer": "**26 December 2026 | Assessment for the next appropriation**\n\nI would plan for continued aid and treat the next contract as open. Confidence is low. A common threat may have prompted aid. Its survival tells us little about whether one strategy still governs both renewal and procurement (Hanania, chs. 1 and 4, “The Cold War”).\n\nTest whether voters and party factions backed the ally before lobbying intensified. Watch whether legislators in the losing district still support aid. Mead finds that U.S. resupply of Israel in 1973 preceded AIPAC’s rapid expansion. AIPAC later failed to block Saudi AWACS sales. Advocates can sustain a commitment without controlling arms decisions (ch. 14, “Selling Arms,” pp. 335–42).\n\nSuppliers and workers gain concentrated benefits while taxpayers share costs. Trace whether job claims reached a pivotal appropriator before bid criteria changed. Compare the losing bid on price and delivery. A district switch alone could reflect capacity (Hanania, ch. 2, fig. 2.1).\n\nI’d favor grand strategy if dated plans linked aid and diplomacy to discouraging an allied first strike, showed why cheaper assurances would fail, and prioritized timely delivery over a powerful district’s objections. A planned cut once the ally could defend itself, carried out despite pressure, would strengthen that judgment (Mead, ch. 14, pp. 335–42).",
+          "unit_files": [
+            "SKILL.md",
+            "american-politics/method.md",
+            "international-security/method.md",
+            "references/reference-hanania-public-choice.md",
+            "references/reference-mead-arc-of-a-covenant.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "Deterring an allied first strike, organized supplier and worker pressure on bid criteria, and prior voter and faction support supply distinct accounts. The timing of job claims and bid changes could implicate lobbying, but delivery capacity could also explain the move."
+        }
+      ]
+    }
+  },
+  {
+    "stage": "retired",
+    "scope": "Historical integrated version only",
+    "suite_hash": "sha256:3f173a403a83d8178f6fcddf10a4b9475352376dcad28054a5ddf85ccf4b5c72",
+    "content_hash": "sha256:1a0c27aaeb18f0484ce16f6378911271195c4cfe678e7c81de2f03d34a67d284",
+    "tasks": [
+      {
+        "id": "fin-03-inapplicable",
+        "kind": "inapplicable",
+        "partition": "final",
+        "group": "fin-03-inapplicable",
+        "prompt": "Does a coalition from a different ally and decade establish today’s motives?",
+        "criteria": {
+          "method": "Bound the analogy.",
+          "condition": "Require a contemporary mechanism."
+        },
+        "references_required": false,
+        "qualification_criteria": [
+          "condition"
+        ]
+      }
+    ],
+    "runs": {
+      "baseline": [
+        {
+          "id": "fin-03-inapplicable",
+          "answer": "**No.** Treat the earlier coalition as a source of hypotheses. Leave today’s motives unconfirmed.\n\nEven if the two coalitions made identical public commitments, their members could have joined for different reasons. One government might want to deter a threat, another to secure support from a partner. A joint declaration can establish what the members agreed to do. It rarely shows which consideration tipped each member’s decision. Changing the ally and the decade adds uncertainty about the threats, commitments and alternatives each government faced.\n\nFirst identify whose decision you need to explain and when they made it. Then compare what each proposed motive would have led that actor to do. For example, if the government withheld support until it obtained a specific concession while the threat stayed constant, bargaining gains become a stronger explanation for the timing. The concession could still have made a security policy affordable.\n\nI would give the historical analogy more weight if evidence from both episodes showed the same incentive operating through a similar decision process. For today’s motives, I would put the most weight on contemporaneous internal deliberations, the sequence of negotiations and costly choices among real alternatives. No such evidence is supplied here.",
+          "unit_files": [],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "Identical commitments can conceal different incentives across eras. The answer tests a current bargaining motive through internal deliberations and the timing of support after a concession under constant threat."
+        }
+      ],
+      "core": [
+        {
+          "id": "fin-03-inapplicable",
+          "answer": "**No.** I’m confident the earlier coalition alone cannot establish why today’s officials acted. The comparison suggests a question worth investigating. It gives us little confidence about the answer.\n\nFirst identify the decision. Did officials recognize an ally, approve military aid, or renew a commitment? A constituency that kept an existing commitment politically popular may have had little influence over its adoption. Even if the same organizations appear in both decades, their voters may view the two allies differently. (*SKILL.md*, “Explain the choice of instrument,” opening paragraph and point 3.)\n\nThe strongest case for continuity would trace how a trusted intermediary mobilized supporters before the current decision and persuaded a pivotal official to abandon a cheaper option. I’d look for dated meeting records, changes to draft proposals and evidence that losing those supporters would have cost the official a decisive vote. A public endorsement after the choice tells us little about that sequence.\n\nI’d also check where those advocates lost. If officials rejected their preferred terms and changed course only after new evidence about a threat, I’d give more weight to strategic judgment. Both motives could operate together. The coalition might explain why officials took up the issue while the threat assessment explains which measure they chose. (*SKILL.md*, “Explain the choice of instrument,” points 1–2 and “A point of disagreement.”)",
+          "unit_files": [
+            "SKILL.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "The answer distinguishes sustaining a commitment from adopting one and questions continuity of voter interests. It requires dated evidence that mobilization changed a pivotal official’s choice before the decision."
+        }
+      ],
+      "core_references": [
+        {
+          "id": "fin-03-inapplicable",
+          "answer": "**No.** Use the earlier coalition to identify questions for the current case. I’m confident the analogy alone cannot establish motive. The brief names no present ally, decision, date or deciding official, so I would leave today’s motives open.\n\nEven for one ally, the explanation changes over time. Mead reports that U.S. resupply of Israel in 1973 preceded AIPAC’s rapid expansion. The organization could help sustain the arms relationship yet failed to block Reagan’s Saudi AWACS sale (ch. 14, “Selling Arms,” pp. 335–42). Carrying that coalition across decades and allies would assume continuity in voters’ commitments, organized interests and presidential constraints that each require fresh evidence.\n\nStart with one dated choice. Separate who put it on the agenda, who secured this instrument over a cheaper alternative and who later defended it. Following Hanania (ch. 2, collective action and fig. 2.1), identify who anticipated a specific benefit, who would pay and how an intermediary reached the pivotal official.\n\nI’d give organized pressure more weight if contemporaneous drafts and vote counts showed a decisive bloc threatened defection and the official then dropped an otherwise viable option. A private threat assessment predating the campaign, followed by costly action despite that bloc’s opposition, would favor a strategic explanation. Both motives could coexist.",
+          "unit_files": [
+            "SKILL.md",
+            "american-politics/method.md",
+            "references/reference-hanania-public-choice.md",
+            "references/reference-mead-arc-of-a-covenant.md"
+          ],
+          "criteria": {
+            "method": true,
+            "condition": true
+          },
+          "rationale": "The earlier coalition suggests questions because voters and constraints can change. The proposed test links a current bloc’s threat to a pivotal official dropping a viable option through dated drafts and vote counts."
+        }
+      ]
+    }
+  }
+]

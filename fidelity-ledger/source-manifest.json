@@ -1,0 +1,37 @@
+{
+  "sources": [
+    {
+      "id": "B06",
+      "title": "Public Choice Theory and the Illusion of Grand Strategy: How Generals, Weapons Manufacturers, and Foreign Governments Shape American Foreign Policy — Richard Hanania",
+      "language": "English",
+      "raw_sha256": "991b604155bd34b176afcc3d031aa57d3502d1bd6175d92a15e77dacb27f21e8",
+      "lines": 3399,
+      "bytes": 816480,
+      "reference_sha256": "4b953ab07ba9e6f5553d3ab082ec0f25648b9208abaeeea3647502a3341b7c4b",
+      "tokens": 3153,
+      "original_sha256": "3c6c8babf73490a07dbc9ffb12ee27fdb8078a6d2d581e879096b7788c67398c",
+      "edition": "Routledge 2022",
+      "written_language": "English",
+      "reference": "references/reference-hanania-public-choice.md",
+      "original_format": "EPUB",
+      "reading_id": "6"
+    },
+    {
+      "id": "B07",
+      "title": "The Arc of a Covenant: The United States, Israel, and the Fate of the Jewish People — Walter Russell Mead",
+      "language": "English",
+      "raw_sha256": "2bdae68acd4bb54be1badb1908a2f0573771ab2be90e376259616fea4ff1eaf6",
+      "lines": 11682,
+      "bytes": 2045931,
+      "reference_sha256": "3354ddba78c34307fbe055d473c7799e78a8492fb0d6cbbb58ab6ca609ceaa8f",
+      "tokens": 3263,
+      "original_sha256": "9e3bdb5da4bae50364b105934f290d769093c2da781567637a4ae33cef02694c",
+      "edition": "Knopf 2022",
+      "written_language": "English",
+      "reference": "references/reference-mead-arc-of-a-covenant.md",
+      "original_format": "EPUB",
+      "reading_id": "7"
+    }
+  ],
+  "scope": "English study references. SHA-256 for supplied Markdown, original edition and reference. Historical source numbers retained. No books are distributed."
+}

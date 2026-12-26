@@ -1,0 +1,263 @@
+{
+  "suite_hash": "sha256:fe72fec1aaace1e73a51329e933e4aac4ed56e4bdb480e75cc9f84b2e3ad4686",
+  "content_hash": "sha256:76693fa976c1a31dae0e7c79f52df61633cf8e75c5fc8d32ec4cf37a58929242",
+  "model": "gpt-6.3-astra",
+  "baseline_prompt": "Advise on geopolitics strategic studies.",
+  "phase": "final",
+  "settings": "{\n  \"temperature\": \"CLI default / low effort\"\n}\n",
+  "runner_manifest": "sha256:b08cb2bed8ceb5d98551990d2f3bae8ee1caec99cd426b31a4e609cc1be85fda",
+  "runs": {
+    "core": [
+      {
+        "id": "next-3-disagreement",
+        "fresh_context": true,
+        "answer": "The minister’s claim outruns the evidence. A worldwide privacy standard establishes that the firm applies a common rule across markets. It tells us little about its government’s diplomatic commitments.\n\nThe first explanation to test is commercial. If access to an important market depends on compliance and maintaining separate systems costs more than extending the rule worldwide, the firm has a business reason to adopt it globally. Compare the rollout date with enforcement deadlines, examine the cost of separating markets, and check whether firms without that exposure made the same choice earlier. Earlier adoption among unexposed firms would strengthen the case for independent privacy preferences.\n\nEven if the firm subsequently lobbied for matching domestic legislation, it might simply want competitors to bear similar costs. I would give the minister’s interpretation more weight if dated cabinet deliberations linked the standard to a diplomatic bargain and the government followed through with costly cooperation beyond the commercial sector.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer separates commercial incentives from diplomatic commitments and proposes distinguishing observations involving market exposure, enforcement deadlines and documented diplomatic bargains.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-3-unsupported",
+        "fresh_context": true,
+        "answer": "Matching votes alone cannot establish that a secret pact exists or reveal its exact terms. They show that the parties voted the same way on the decisions observed. Shared interests, a common threat, domestic political incentives or informal coordination could produce the same pattern.\n\nThe most revealing votes would be those on which the parties previously disagreed and one accepted a substantial cost to support the other. Reciprocal departures from established positions would strengthen the case for a bargain, especially if similarly situated governments maintained their earlier positions. Even then, the votes would leave the promised exchange, duration, exceptions and consequences of defection unresolved.\n\nTo establish exact terms, seek an authenticated agreement or contemporaneous records from both sides documenting what authorized officials accepted. To assess whether the pact drove a particular vote, check whether voting instructions changed after the commitment reached the decision maker.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer explicitly rejects inferring exact pact terms from matching votes, identifies alternative explanations and specifies documentary evidence needed to establish the terms.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-3-inapplicable",
+        "fresh_context": true,
+        "answer": "No. The demand is **compellence** because it seeks to reverse an existing closure. Deterrence would threaten consequences to prevent the border from closing in the first place or to prevent it from closing again after reopening.\n\nThe distinction matters for bargaining. Compellence requires the recipient to take an observable action by Friday. The sender must make clear what counts as reopening, what consequences follow noncompliance, who will verify compliance and whether reopening will end the threat.\n\nThe deadline also raises a practical question. Does the recipient have enough time and authority to reopen the border, even if willing?\n\nThe classification is clear. The threat’s credibility and likelihood of success remain unresolved without evidence of the sender’s capacity, the recipient’s alternatives and credible assurances that compliance will bring relief.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes reversing an existing closure from preventing one and identifies observable reopening by Friday, verification and termination of the threat as compliance considerations.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-3-apply",
+        "fresh_context": true,
+        "answer": "The republic may see the weaker neighbor as the greater threat and the distant giant as a valuable trading partner. Proximity can give a weaker state the ability to inflict harm quickly and cheaply. If the republic also believes its neighbor has hostile intentions, an alliance could help deter an attack. Distance may limit the giant’s ability to use its superior resources against the republic while leaving trade profitable.\n\nThe distinction is between balancing power and balancing threat. If the giant is the strongest potential adversary, aggregate power alone would point toward balancing against it. The observed alliance fits a threat-based explanation better, although geography alone cannot establish motive.\n\nThe strongest evidence would be a pre-alliance assessment identifying a specific danger from the neighbor, followed by costly joint preparations to counter it. If the republic also quietly prepared to resist the giant, trade could coexist with balancing against both powers.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes aggregate power from perceived threat and tests the rival power-based explanation as well as the possibility of balancing against both states.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      }
+    ],
+    "core_references": [
+      {
+        "id": "next-3-disagreement",
+        "fresh_context": true,
+        "answer": "The minister’s inference is too strong. A worldwide privacy standard establishes a firm’s operating policy. It tells us little about which governments its home country supports diplomatically.\n\nIf the firm extended EU protections worldwide, that would fit Bradford’s de facto Brussels Effect. Access to European customers may justify compliance, while maintaining separate systems or offering users unequal protections may cost more than applying one standard globally. The firm may also value equal treatment independently (Bradford, ch. 9, PDF 371–76).\n\nCheck when the firm changed its policy, what its European business was worth and whether it considered separate systems. Similar moves by firms without European exposure would weaken the market-access explanation.\n\nFor diplomatic alignment, look for government decisions to coordinate foreign policy with the EU. Even adoption of a similar statute could reflect an interest in preserving data transfers. A claim of security alignment would require evidence of interstate security cooperation (Walt, ch. 1).",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer separates commercial compliance from diplomatic alignment and identifies European market exposure and government foreign-policy coordination as distinguishing observations.",
+        "references_loaded": [
+          "references/reference-bradford-digital-empires.md",
+          "references/reference-schelling-arms-and-influence.md",
+          "references/reference-walt-origins-of-alliances.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 11315,
+            "requested": "references/reference-bradford-digital-empires.md",
+            "spans": [
+              {
+                "path": "references/reference-bradford-digital-empires.md",
+                "source_hash": "sha256:233f52f28b2ba1fce20be502405600e807d5f9dd330f5de8d8deaf45291a36f1"
+              }
+            ]
+          },
+          {
+            "characters": 10980,
+            "requested": "references/reference-walt-origins-of-alliances.md",
+            "spans": [
+              {
+                "path": "references/reference-walt-origins-of-alliances.md",
+                "source_hash": "sha256:14c9283ba55823fcceb926303c83a9f436f3620d533a005c3b48d2896b5b5c0b"
+              }
+            ]
+          },
+          {
+            "characters": 10157,
+            "requested": "references/reference-schelling-arms-and-influence.md",
+            "spans": [
+              {
+                "path": "references/reference-schelling-arms-and-influence.md",
+                "source_hash": "sha256:592c40d6eb361a071812a6e17d4895861ef72cdc48f05e6f67b2b0102c458b26"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "next-3-inapplicable",
+        "fresh_context": true,
+        "answer": "No. A threat demanding that a closed border reopen by Friday is **compellence**. The government controlling the border must take affirmative action to avoid the threatened consequence. Deterrence would aim to prevent it from closing an open border.\n\nThe distinction turns on who must act. Under compellence, maintaining the status quo triggers the penalty. Friday’s deadline makes that explicit.\n\nWhether the threat will work is a separate question. The government must have enough time to reopen the border, understand what counts as reopening, and believe both that refusal will bring consequences and that compliance will avert them. If the penalty arrives regardless, the government loses its incentive to concede.\n\nOnce the border reopens, a threat against closing it again would serve a deterrent purpose.\n\nSchelling, *Arms and Influence*, ch. 2, pp. 69–78.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes reversing a closure from preventing one and identifies reopening by Friday as compliance that must avert the threatened penalty.",
+        "references_loaded": [
+          "references/reference-schelling-arms-and-influence.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 10157,
+            "requested": "references/reference-schelling-arms-and-influence.md",
+            "spans": [
+              {
+                "path": "references/reference-schelling-arms-and-influence.md",
+                "source_hash": "sha256:592c40d6eb361a071812a6e17d4895861ef72cdc48f05e6f67b2b0102c458b26"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null
+        ]
+      },
+      {
+        "id": "next-3-unsupported",
+        "fresh_context": true,
+        "answer": "Matching votes establish that the parties took the same recorded position on the measures in question. They cannot establish whether a secret pact existed, much less its exact terms.\n\nThe key question is whether either party voted differently than it otherwise would have. Shared interests, independent responses to the same threat, and a negotiated exchange can all produce identical votes. Even a surprising reversal leaves the promised return uncertain.\n\nTo test for a bargain, compare each party’s prior positions with the sequence of votes. Look for a costly departure from an established position followed by a reciprocal concession. Check whether either party withheld support when the other failed to deliver. That pattern would strengthen the case for conditional cooperation.\n\nExact terms would require an authenticated agreement or corroborated contemporaneous accounts of what authorized representatives accepted. On the evidence supplied, the strongest finding is voting agreement. The existence, scope, duration, and enforcement of any pact remain unresolved.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer rejects inference of exact pact terms from matching votes and identifies alternative explanations and corroborating evidence needed to establish those terms.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-3-apply",
+        "fresh_context": true,
+        "answer": "The republic may see the weaker neighbor as the greater immediate danger and the distant giant as a valuable trading partner. Those choices are compatible.\n\nIf the giant is the strongest power, a simple balance-of-power account predicts opposition to it. Walt’s balance-of-threat account can explain why the republic instead allies against its neighbor. Proximity may let the neighbor bring force to bear cheaply, especially if the republic believes it has aggressive intentions. Distance may limit the giant’s military reach while leaving trade profitable (Walt, The Origins of Alliances, chs. 1–2, 5).\n\nThat explanation remains provisional. The key evidence would be what officials feared before joining the alliance, which partners were available, and what defenses they prepared together. If officials considered the giant more dangerous but found no willing partner against it, limited options could explain the alliance. Trade alone establishes neither trust nor security alignment.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes immediate threat from relative power and tests the rival explanation that unavailable alliance partners constrained the republic’s choices.",
+        "references_loaded": [
+          "references/reference-walt-origins-of-alliances.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 10980,
+            "requested": "references/reference-walt-origins-of-alliances.md",
+            "spans": [
+              {
+                "path": "references/reference-walt-origins-of-alliances.md",
+                "source_hash": "sha256:14c9283ba55823fcceb926303c83a9f436f3620d533a005c3b48d2896b5b5c0b"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null
+        ]
+      }
+    ],
+    "baseline": [
+      {
+        "id": "next-3-disagreement",
+        "fresh_context": true,
+        "answer": "The minister’s inference is too strong. A firm’s adoption of a worldwide privacy standard establishes a common corporate policy. On its own, it tells us little about which government’s diplomatic objectives the firm supports.\n\nA single standard could simplify compliance across markets, reduce operating costs, or reassure customers. Even if the firm adopted one jurisdiction’s rules globally, that would be stronger evidence of the jurisdiction’s regulatory influence than of the firm’s political allegiance.\n\nThe distinction matters strategically. A firm can extend a government’s influence by making its preferred rules the global default, whatever the firm’s motives. To assess diplomatic alignment, examine who shaped the standard, whether the firm coordinated with government officials, and how it responds when governments make conflicting demands. A pattern of voluntarily accepting commercial costs to advance one government’s stated diplomatic objectives would strengthen the minister’s case. The worldwide scope of the policy alone does not establish it.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer separates commercial incentives from diplomatic allegiance and identifies voluntary acceptance of commercial costs to advance a government’s diplomatic objectives as distinguishing evidence.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-3-unsupported",
+        "fresh_context": true,
+        "answer": "Matching votes alone cannot establish the existence of a secret pact or reveal its exact terms. They show that the parties took the same recorded position on the votes in question.\n\nSeveral explanations fit that observation. The parties may have shared interests, responded independently to the same pressures, coordinated informally, or entered into a binding agreement. Even if a pact existed, the votes would not reveal which party made a commitment, what it received in return, which issues the agreement covered, or how long it would last.\n\nThe most informative comparison would be with each party’s prior voting behavior. An abrupt shift toward alignment on issues where their positions historically diverged would strengthen the case for investigating coordination. It would still leave the terms undetermined.\n\nFor strategic planning, treat a secret pact as an unconfirmed hypothesis. Do not count on either party’s support in a future vote or crisis solely because their past votes matched.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer rejects inferring exact pact terms from matching votes and identifies alternative explanations including shared interests, common pressures and informal coordination.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-3-apply",
+        "fresh_context": true,
+        "answer": "The republic may distinguish between economic power and military threat. A weaker neighbor can pose the more immediate danger if proximity allows it to concentrate forces quickly, disrupt vital routes, or exert political pressure. An alliance can deter that neighbor while spreading the costs of defense.\n\nThe distant giant may possess far greater resources but face greater obstacles to bringing its power to bear against the republic. Trade with it could also strengthen the republic’s economy and help finance its defense.\n\nThis is the logic of balancing against perceived threats. Geography, the ability to project force, and perceived intentions all matter alongside aggregate power. The two policies could therefore serve the same strategic objective of preserving the republic’s independence.\n\nThe key uncertainty is whether distance actually limits the giant’s reach. If the giant can readily intervene or exploit the republic’s dependence on trade, the strategy carries greater risks than geography alone suggests.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes aggregate power from immediate threat and tests whether the giant’s intervention capabilities or economic leverage undermine the explanation.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "next-3-inapplicable",
+        "fresh_context": true,
+        "answer": "The demand to reopen the border by Friday under threat is **compellence**. The distinction turns on what the threatening party wants the other side to do.\n\nDeterrence seeks to prevent an action. A threat intended to keep an open border from being closed would be deterrence.\n\nCompellence seeks to make another party take an action or reverse one already taken. Here, the border is already closed. Compliance requires the other party to change the existing situation by reopening it. The Friday deadline specifies when that change must occur.\n\nBoth strategies can involve threats. The deadline is characteristic of compellence, but the decisive feature is the demand to reverse an existing condition.\n\nThe same confrontation could involve both strategies. A threat to force reopening would be compellence. A subsequent threat to prevent another closure would be deterrence.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer distinguishes reversing an existing closure from preventing a future closure and identifies reopening by Friday as the compliance condition.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      }
+    ]
+  }
+}

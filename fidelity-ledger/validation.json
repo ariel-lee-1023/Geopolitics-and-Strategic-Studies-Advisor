@@ -1,6 +1,8 @@
 {
   "errors": [],
-  "warnings": [],
+  "warnings": [
+    "SKILL.md body is ~4,294 tokens, above its ~3,325 planning estimate (300 + 75x5 + 350x5 + 900 + index) by more than the 10% comparison band. Necessary supported content may exceed it."
+  ],
   "facts": {
     "skill_root": ".",
     "discovery_entry": ".agents/skills/geopolitics-and-strategic-studies-advisor",
@@ -12,12 +14,22 @@
         "Copyright (c) 2026 Ariel Lee"
       ]
     },
-    "master_body_tokens": 3011,
-    "master_budget": 2750,
-    "master_capabilities": 4,
+    "master_body_tokens": 4294,
+    "master_budget": 3325,
+    "master_capabilities": 5,
     "master_guideline": 4500,
     "budget_kind": "advisory",
     "references": {
+      "reference-bradford-digital-empires.md": {
+        "tokens": 2828,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 9,
+        "budget": 7800
+      },
       "reference-hanania-public-choice.md": {
         "tokens": 3153,
         "guideline": 14000,
@@ -37,8 +49,28 @@
         "type": "text",
         "sections": 21,
         "budget": 10174
+      },
+      "reference-schelling-arms-and-influence.md": {
+        "tokens": 2539,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 7,
+        "budget": 7269
+      },
+      "reference-walt-origins-of-alliances.md": {
+        "tokens": 2745,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 8,
+        "budget": 7543
       }
     },
-    "books": 2
+    "books": 5
   }
 }

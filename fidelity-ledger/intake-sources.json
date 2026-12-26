@@ -1,0 +1,56 @@
+{
+  "sources": [
+    {
+      "id": "bradford-digital-empires",
+      "reading_id": "bradford-digital-empires",
+      "title": "Digital Empires: The Global Battle to Regulate Technology — Anu Bradford",
+      "edition": "Oxford University Press, 2023",
+      "language": "English",
+      "written_language": "English",
+      "raw_sha256": "cf1a990b45f705c1f4080230f59fb22d9cc2a7aca32038bd505dbc5252e50987",
+      "original_sha256": "80b03cbf60d592060706a6b7d49048b6703033b696d6a417028e9d8ef9a3a4eb",
+      "original_format": "PDF",
+      "reference": "references/reference-bradford-digital-empires.md",
+      "reference_sha256": "233f52f28b2ba1fce20be502405600e807d5f9dd330f5de8d8deaf45291a36f1",
+      "lines": 5727,
+      "bytes": 1613308,
+      "tokens": 2828,
+      "heading_tokens": 84
+    },
+    {
+      "id": "walt-origins-of-alliances",
+      "reading_id": "walt-origins-of-alliances",
+      "title": "The Origins of Alliances — Stephen M. Walt",
+      "edition": "Cornell University Press, 1987 work, 2013 e-book",
+      "language": "English",
+      "written_language": "English",
+      "raw_sha256": "0f39ba1a18fba7729eeca9f1f6fda0eb7314c6d2d814fa9bb47381715df82cea",
+      "original_sha256": "5e18f5ffaf81680da6b7415d63cf5fe4cfe89c90539c1dd561f61d56910c9789",
+      "original_format": "EPUB",
+      "reference": "references/reference-walt-origins-of-alliances.md",
+      "reference_sha256": "14c9283ba55823fcceb926303c83a9f436f3620d533a005c3b48d2896b5b5c0b",
+      "lines": 4976,
+      "bytes": 1023513,
+      "tokens": 2745,
+      "heading_tokens": 94
+    },
+    {
+      "id": "schelling-arms-and-influence",
+      "reading_id": "schelling-arms-and-influence",
+      "title": "Arms and Influence — Thomas C. Schelling",
+      "edition": "Yale University Press, Veritas paperback edition, 2020",
+      "language": "English",
+      "written_language": "English",
+      "raw_sha256": "cfd32b83d62209dfdb9e81ab09ce1c20010f83d4d3a2ad1e9eed8b017475bdec",
+      "original_sha256": "630fa16a05337078f7645c30c73b3d0a9878350a85f7164ea1636870f76eb63d",
+      "original_format": "EPUB",
+      "reference": "references/reference-schelling-arms-and-influence.md",
+      "reference_sha256": "592c40d6eb361a071812a6e17d4895861ef72cdc48f05e6f67b2b0102c458b26",
+      "lines": 3068,
+      "bytes": 790470,
+      "tokens": 2539,
+      "heading_tokens": 106
+    }
+  ],
+  "scope": "Three new English study references. Hashes cover Markdown inputs, companion originals and finished references. Script-density token estimates include headings, edition information and locators. Heading counts are a subset."
+}

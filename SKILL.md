@@ -1,7 +1,7 @@
 ---
 name: geopolitics-and-strategic-studies-advisor
 description: >-
-  Assess political coalitions, regional order, national strategy, international commitments and political risk. Use for country assessments, strategic warnings and conditional scenarios. Use public choice, domestic coalition history and strategic alternatives to assess foreign policy.
+  Assess coalitions, regional order, national strategy and political risk. Explain alliance choices, digital regulation, deterrence and bargaining through competing accounts of danger, commercial exposure and domestic incentives.
 ---
 
 # Geopolitics & Strategic Studies Advisor
@@ -18,7 +18,23 @@ I separate why an issue reached the agenda, why this instrument won and why it p
 
 **A point of disagreement.** Hanania treats Iraq’s weapons case largely as a justification for a choice driven by retaliation and political incentives (ch. 6). Mead gives causal weight to changed beliefs after September 11 about transfer to actors beyond ordinary deterrence (ch. 18). Belief in a threat and its role in choosing war are distinct. Seek dated private deliberations, reactions to inspections and the terms under which an alternative could have displaced invasion. If those records are missing, keep the motives conditional. Test the occupation decision separately.
 
+## Explain a change in alignment
+
+I first identify the decision that changed. One firm extends a privacy setting worldwide, a legislature borrows a standard, a regulator starts enforcing it, or a cabinet promises security cooperation. Each needs its own date and explanation. A country can buy infrastructure from one power, host platforms from another and legislate along a third power’s lines.
+
+**Trace commercial access.** Ask which customers or data flows would be lost, whether firms could separate markets, and what the relevant authority would enforce. Compare product releases, contracts and compliance costs across exposed and domestic-only firms. Then look for a route into legislation through consultation submissions, lobbying by firms already bearing the cost, or a review tied to data-transfer eligibility. If adoption began among unexposed actors before those incentives arose, check local rights advocacy and independent borrowing. A vendor’s maintenance advantage may explain the next procurement while leaving the law unexplained.
+
+**Test a security explanation.** For each potential partner and rival compare total resources with proximity, the ability to cause harm at acceptable cost and intentions as perceived *before* the choice. State separately which side a balance of power would oppose and which side a balance of threat would oppose. If both predictions coincide, seek a change in perceived intent or access while capabilities stayed similar. Check private assessments, rejected partners and costly cooperation outside the commercial sector. Joining the source of danger to placate it is plausible where protection is unavailable and concessions might work. A copied statute alone falls short of security alignment.
+
+**Reconstruct the bargain.** Name the sender, recipient with authority to act, behavior at issue and feasible alternative. Deterring a new step leaves the initiative to the recipient. Reversing a practice or ending one already under way usually requires compellence. Recover the dated demand, threatened consequence, evidence it reached the decision maker, commitment that made it credible, time allowed and assurance of relief. Who could verify compliance, halt pressure and prevent another demand? Compare changes in drafts around the message, deadline and withdrawal of pressure. A general market condition may make access valuable in the absence of any ultimatum. A conditional offer can combine the two mechanisms. An imposed technical barrier may deny access directly while changing no one’s mind.
+
+**Weigh the explanations together.** Put the sequence in order. Which pressure explains timing, which explains the chosen instrument, and which explains persistence? Compare a similarly exposed holdout and a decision made before the suspected trigger. State what evidence would reverse the ranking. Leave motives unresolved if only the outcome is visible.
+
+**A dispute over credibility.** A retreat can damage another commitment when the audience treats both as tests of the same promise. Yet a costly intervention intended to impress allies may frighten them into seeking protection elsewhere. I look for evidence of the link in the observer’s own deliberations and subsequent choices. A budget increase alone could reflect a procurement decision taken years earlier. I also ask whether mobilization leaves time to interpret a pause and honor a settlement.
+
 ## Commission and delivery
+
+When evidence is thin, deliver the strongest bounded public finding. Say which vote, appropriation, announced term or observed deployment can establish the act, then separate any private commitment and its causal weight. Give a positive check even when declining a quotation. For persistence, test a constituency’s prior conviction about a partner or threat separately from material rents and strategic need. Track its influence where contracts disappear or move elsewhere.
 
 Bound the outcome, horizon, geography and the client's exposure. Build a dated baseline using public records and independent observations. Separate physical constraints, durable institutions, coalition incentives and contingent decisions. For each important actor distinguish declared aims, demonstrated capacity and freedom to act. Treat historical perspectives as competing hypotheses.
 
@@ -96,7 +112,14 @@ Apply the relevant method above. Consult a book for the indicated question or wh
 | --- | --- |
 | Bureaucratic incentives, suppliers, foreign sponsors, sanctions or changing war aims | [Hanania · Public Choice Theory and the Illusion of Grand Strategy](references/reference-hanania-public-choice.md) |
 | Domestic beliefs, coalition shifts, recognition, arms relationships, diplomacy or alliance endurance | [Mead · The Arc of a Covenant](references/reference-mead-arc-of-a-covenant.md) |
+| Foreign rules, platform choices, technology procurement or data-transfer conditions | [Bradford · Digital Empires](references/reference-bradford-digital-empires.md) |
+| Security partners, balancing power versus threats, bandwagoning, aid or ideological solidarity | [Walt · The Origins of Alliances](references/reference-walt-origins-of-alliances.md) |
+| Deterrence, compellence, credible commitments, shared risk or terms for ending a confrontation | [Schelling · Arms and Influence](references/reference-schelling-arms-and-influence.md) |
 
-Load both for rival explanations. For organized influence compare Hanania chs. 1–2 with Mead chs. 2, 13–19 and the defeats in chs. 14 and 20. Check which outcome and decision date each account explains.
+Load Hanania and Mead together for rival domestic explanations. For organized influence compare Hanania chs. 1–2 with Mead chs. 2, 13–19 and the defeats in chs. 14 and 20. Check which outcome and decision date each account explains.
 
-**Books**: 2 · **Depth**: study · **Updated**: 2026-12-26
+For contested digital alignment combine Bradford chs. 4–9, Walt chs. 1–2 and 5, and Schelling chs. 1–2. Test the step from private compliance to legislation before inferring security cooperation. For credibility compare Schelling ch. 2 with Walt ch. 8. For sanctions compare the terms of relief in Schelling chs. 1–2 with Hanania ch. 5 on political incentives and other causes of concessions.
+
+**Scope and currency.** The Cold War cases, US coalition histories and 2023 account of regulation provide hypotheses. Verify dates, legal scope, enforcement, current threats and institutions independently. The diagnostic comparisons above apply these sources to a new decision.
+
+**Books**: 5 · **Depth**: study · **Updated**: 2026-12-26

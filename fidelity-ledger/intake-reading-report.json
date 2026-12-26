@@ -1,0 +1,26 @@
+{
+  "bradford-digital-empires": {
+    "unique_lines": 222,
+    "repeated_lines": 4,
+    "input_tokens": 15546,
+    "unresolved": [],
+    "coverage_fraction": 0.03876375065479309,
+    "budget_alert": true
+  },
+  "walt-origins-of-alliances": {
+    "unique_lines": 420,
+    "repeated_lines": 5,
+    "input_tokens": 15725,
+    "unresolved": [],
+    "coverage_fraction": 0.08440514469453377,
+    "budget_alert": true
+  },
+  "schelling-arms-and-influence": {
+    "unique_lines": 357,
+    "repeated_lines": 3,
+    "input_tokens": 14025,
+    "unresolved": [],
+    "coverage_fraction": 0.11636245110821382,
+    "budget_alert": true
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "suite_sha256": "fe72fec1aaace1e73a51329e933e4aac4ed56e4bdb480e75cc9f84b2e3ad4686",
+  "runtime": "sha256:76693fa976c1a31dae0e7c79f52df61633cf8e75c5fc8d32ec4cf37a58929242",
+  "runs": {
+    "grade-2c56dff1fd52d38d9d2149a2": "sha256:30a6d0ba93591f4764c141bfdfb39df8d3e0af2b6f0c01fe64bb823082dff1d8",
+    "grade-d732d0830b1e756283e568a1": "sha256:ff460e275310c38d6e2f88f8667a3866e75f2ecfbee574ed4e50be07433041f8",
+    "grade-fce75119e15be80ac58000dc": "sha256:84be8b61c5944192875ef5c2eeecd83b80acf0f23f69178d5102c9f4762faca9",
+    "predict-0d39ac76f41cbf9daae21b56": "sha256:8f672e4f388616abad09da3014507d412e192033cc4e09cb1020e672e295e4f6",
+    "predict-296f753d5c7e18dca75bcbd4": "sha256:90a8fe5a7d5f6bc6962def4c6bfee5f5aad848b4ec9378d7ab213a0f62a5f9b6",
+    "predict-6fa011e90ae5f4edd56c5358": "sha256:b08cb2bed8ceb5d98551990d2f3bae8ee1caec99cd426b31a4e609cc1be85fda"
+  },
+  "archive": "acceptance-evidence.json.gz",
+  "format": "A gzip-compressed UTF-8 JSON map from relative run paths to unmodified UTF-8 file contents. Extract to an empty folder to verify the prediction and grade manifests.",
+  "development": {
+    "prediction": "predict-0d39ac76f41cbf9daae21b56",
+    "grade": "grade-fce75119e15be80ac58000dc",
+    "passed": true,
+    "points": {
+      "baseline": 9,
+      "core": 9,
+      "core_references": 10
+    },
+    "maximum": 10
+  },
+  "final": {
+    "prediction": "predict-6fa011e90ae5f4edd56c5358",
+    "grade": "grade-2c56dff1fd52d38d9d2149a2",
+    "passed": true,
+    "points": {
+      "baseline": 8,
+      "core": 8,
+      "core_references": 8
+    },
+    "maximum": 8
+  },
+  "earlier": {
+    "attempt1-pred": "predict-296f753d5c7e18dca75bcbd4",
+    "attempt1-grade": "grade-d732d0830b1e756283e568a1"
+  },
+  "archive_sha256": "aa423f5f250bc33b5b57c2781c2e503fad10f3f8853d795975c6d755f7956df3"
+}

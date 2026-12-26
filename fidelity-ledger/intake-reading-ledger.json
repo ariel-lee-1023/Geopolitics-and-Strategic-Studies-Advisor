@@ -1,0 +1,2323 @@
+{
+  "sources": {
+    "bradford-digital-empires": {
+      "lines": 5727,
+      "output_budget": 3000
+    },
+    "walt-origins-of-alliances": {
+      "lines": 4976,
+      "output_budget": 2800
+    },
+    "schelling-arms-and-influence": {
+      "lines": 3068,
+      "output_budget": 2800
+    }
+  },
+  "reads": [
+    {
+      "source": "bradford-digital-empires",
+      "start": 1,
+      "end": 74,
+      "tokens": 2317,
+      "reason": "structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 94,
+      "end": 94,
+      "tokens": 38,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 98,
+      "end": 98,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 102,
+      "end": 102,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 106,
+      "end": 106,
+      "tokens": 89,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 110,
+      "end": 110,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 118,
+      "end": 118,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 122,
+      "end": 122,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 124,
+      "end": 124,
+      "tokens": 21,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 126,
+      "end": 126,
+      "tokens": 80,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 176,
+      "end": 176,
+      "tokens": 26,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 180,
+      "end": 180,
+      "tokens": 52,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 186,
+      "end": 186,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 240,
+      "end": 240,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 244,
+      "end": 244,
+      "tokens": 28,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 248,
+      "end": 248,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 448,
+      "end": 448,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 452,
+      "end": 452,
+      "tokens": 93,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 460,
+      "end": 460,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 660,
+      "end": 660,
+      "tokens": 83,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 664,
+      "end": 664,
+      "tokens": 38,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 668,
+      "end": 668,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 672,
+      "end": 672,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 676,
+      "end": 676,
+      "tokens": 46,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 680,
+      "end": 680,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 870,
+      "end": 870,
+      "tokens": 71,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 920,
+      "end": 920,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 924,
+      "end": 924,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 928,
+      "end": 928,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 932,
+      "end": 932,
+      "tokens": 48,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 934,
+      "end": 934,
+      "tokens": 24,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 936,
+      "end": 936,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 948,
+      "end": 948,
+      "tokens": 31,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 960,
+      "end": 960,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 964,
+      "end": 964,
+      "tokens": 39,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 998,
+      "end": 998,
+      "tokens": 29,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1000,
+      "end": 1000,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1004,
+      "end": 1004,
+      "tokens": 38,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1086,
+      "end": 1086,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1090,
+      "end": 1090,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1146,
+      "end": 1146,
+      "tokens": 85,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1158,
+      "end": 1158,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1162,
+      "end": 1162,
+      "tokens": 85,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1174,
+      "end": 1174,
+      "tokens": 45,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1293,
+      "end": 1293,
+      "tokens": 51,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1301,
+      "end": 1301,
+      "tokens": 99,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1309,
+      "end": 1309,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1313,
+      "end": 1313,
+      "tokens": 75,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1375,
+      "end": 1375,
+      "tokens": 47,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1379,
+      "end": 1379,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1383,
+      "end": 1383,
+      "tokens": 82,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1397,
+      "end": 1397,
+      "tokens": 54,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1401,
+      "end": 1401,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1405,
+      "end": 1405,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1525,
+      "end": 1525,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1529,
+      "end": 1529,
+      "tokens": 96,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1533,
+      "end": 1533,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1541,
+      "end": 1541,
+      "tokens": 78,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1563,
+      "end": 1563,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1567,
+      "end": 1567,
+      "tokens": 71,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1571,
+      "end": 1571,
+      "tokens": 59,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1575,
+      "end": 1575,
+      "tokens": 87,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1715,
+      "end": 1715,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1719,
+      "end": 1719,
+      "tokens": 54,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1727,
+      "end": 1727,
+      "tokens": 61,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1754,
+      "end": 1754,
+      "tokens": 49,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1758,
+      "end": 1758,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1762,
+      "end": 1762,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1796,
+      "end": 1796,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1808,
+      "end": 1808,
+      "tokens": 40,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1812,
+      "end": 1812,
+      "tokens": 82,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1820,
+      "end": 1820,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1824,
+      "end": 1824,
+      "tokens": 75,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1832,
+      "end": 1832,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1852,
+      "end": 1852,
+      "tokens": 67,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1856,
+      "end": 1856,
+      "tokens": 56,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1860,
+      "end": 1860,
+      "tokens": 105,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1868,
+      "end": 1868,
+      "tokens": 42,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1896,
+      "end": 1896,
+      "tokens": 101,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1908,
+      "end": 1908,
+      "tokens": 86,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1912,
+      "end": 1912,
+      "tokens": 101,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1916,
+      "end": 1916,
+      "tokens": 94,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1928,
+      "end": 1928,
+      "tokens": 64,
+      "reason": "regulatory models and cross-border pressures · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1948,
+      "end": 1948,
+      "tokens": 67,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1952,
+      "end": 1952,
+      "tokens": 122,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1962,
+      "end": 1962,
+      "tokens": 19,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1964,
+      "end": 1964,
+      "tokens": 72,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1968,
+      "end": 1968,
+      "tokens": 122,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1980,
+      "end": 1980,
+      "tokens": 122,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1984,
+      "end": 1984,
+      "tokens": 122,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1992,
+      "end": 1992,
+      "tokens": 27,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1998,
+      "end": 1998,
+      "tokens": 19,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2000,
+      "end": 2000,
+      "tokens": 120,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2004,
+      "end": 2004,
+      "tokens": 122,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2008,
+      "end": 2008,
+      "tokens": 102,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2010,
+      "end": 2010,
+      "tokens": 50,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2012,
+      "end": 2012,
+      "tokens": 122,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2020,
+      "end": 2020,
+      "tokens": 94,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2022,
+      "end": 2022,
+      "tokens": 50,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2028,
+      "end": 2028,
+      "tokens": 107,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2036,
+      "end": 2036,
+      "tokens": 73,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2044,
+      "end": 2044,
+      "tokens": 40,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2048,
+      "end": 2048,
+      "tokens": 122,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2056,
+      "end": 2056,
+      "tokens": 109,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2102,
+      "end": 2102,
+      "tokens": 122,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2106,
+      "end": 2106,
+      "tokens": 122,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2110,
+      "end": 2110,
+      "tokens": 122,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2118,
+      "end": 2118,
+      "tokens": 44,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2148,
+      "end": 2148,
+      "tokens": 122,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2156,
+      "end": 2156,
+      "tokens": 122,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2214,
+      "end": 2214,
+      "tokens": 28,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2240,
+      "end": 2240,
+      "tokens": 101,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2244,
+      "end": 2244,
+      "tokens": 122,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2248,
+      "end": 2248,
+      "tokens": 70,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2252,
+      "end": 2252,
+      "tokens": 28,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2256,
+      "end": 2256,
+      "tokens": 70,
+      "reason": "market power and limits · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1968,
+      "end": 1968,
+      "tokens": 675,
+      "reason": "verification",
+      "question": "Which conditions, legislative pathways and Japanese commitments are explicit?",
+      "resolution": "Market size, capacity, stringency, inelastic target and nondivisibility. Advocacy and adequacy are distinct. Japan is described as having amended its privacy law. No claim about further rules."
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2000,
+      "end": 2000,
+      "tokens": 408,
+      "reason": "verification",
+      "question": "Which conditions, legislative pathways and Japanese commitments are explicit?",
+      "resolution": "Market size, capacity, stringency, inelastic target and nondivisibility. Advocacy and adequacy are distinct. Japan is described as having amended its privacy law. No claim about further rules."
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2012,
+      "end": 2012,
+      "tokens": 468,
+      "reason": "verification",
+      "question": "Which conditions, legislative pathways and Japanese commitments are explicit?",
+      "resolution": "Market size, capacity, stringency, inelastic target and nondivisibility. Advocacy and adequacy are distinct. Japan is described as having amended its privacy law. No claim about further rules."
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 344,
+      "end": 344,
+      "tokens": 61,
+      "reason": "counterexamples and boundary review · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 352,
+      "end": 352,
+      "tokens": 61,
+      "reason": "counterexamples and boundary review · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 356,
+      "end": 356,
+      "tokens": 61,
+      "reason": "counterexamples and boundary review · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 364,
+      "end": 364,
+      "tokens": 61,
+      "reason": "counterexamples and boundary review · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 372,
+      "end": 372,
+      "tokens": 61,
+      "reason": "counterexamples and boundary review · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 376,
+      "end": 376,
+      "tokens": 61,
+      "reason": "counterexamples and boundary review · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 380,
+      "end": 380,
+      "tokens": 61,
+      "reason": "counterexamples and boundary review · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 388,
+      "end": 388,
+      "tokens": 56,
+      "reason": "counterexamples and boundary review · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 600,
+      "end": 600,
+      "tokens": 61,
+      "reason": "counterexamples and boundary review · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 874,
+      "end": 874,
+      "tokens": 61,
+      "reason": "counterexamples and boundary review · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1611,
+      "end": 1611,
+      "tokens": 54,
+      "reason": "counterexamples and boundary review · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1623,
+      "end": 1623,
+      "tokens": 61,
+      "reason": "counterexamples and boundary review · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2276,
+      "end": 2276,
+      "tokens": 61,
+      "reason": "counterexamples and boundary review · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2292,
+      "end": 2292,
+      "tokens": 34,
+      "reason": "counterexamples and boundary review · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2316,
+      "end": 2316,
+      "tokens": 36,
+      "reason": "counterexamples and boundary review · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2344,
+      "end": 2344,
+      "tokens": 50,
+      "reason": "conclusion · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2346,
+      "end": 2346,
+      "tokens": 15,
+      "reason": "conclusion · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2348,
+      "end": 2348,
+      "tokens": 50,
+      "reason": "conclusion · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2352,
+      "end": 2352,
+      "tokens": 50,
+      "reason": "conclusion · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2356,
+      "end": 2356,
+      "tokens": 50,
+      "reason": "conclusion · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2360,
+      "end": 2360,
+      "tokens": 50,
+      "reason": "conclusion · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2364,
+      "end": 2364,
+      "tokens": 50,
+      "reason": "conclusion · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2368,
+      "end": 2368,
+      "tokens": 50,
+      "reason": "conclusion · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2372,
+      "end": 2372,
+      "tokens": 50,
+      "reason": "conclusion · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2386,
+      "end": 2386,
+      "tokens": 29,
+      "reason": "conclusion · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2124,
+      "end": 2124,
+      "tokens": 15,
+      "reason": "global reaction beyond initial scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2128,
+      "end": 2128,
+      "tokens": 71,
+      "reason": "global reaction beyond initial scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2140,
+      "end": 2140,
+      "tokens": 71,
+      "reason": "global reaction beyond initial scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 2144,
+      "end": 2144,
+      "tokens": 71,
+      "reason": "global reaction beyond initial scope · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 1,
+      "end": 85,
+      "tokens": 1800,
+      "reason": "structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 195,
+      "end": 211,
+      "tokens": 837,
+      "reason": "definitions and tests · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 313,
+      "end": 317,
+      "tokens": 301,
+      "reason": "definitions and tests · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 347,
+      "end": 347,
+      "tokens": 132,
+      "reason": "definitions and tests · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 351,
+      "end": 351,
+      "tokens": 132,
+      "reason": "definitions and tests · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 357,
+      "end": 357,
+      "tokens": 132,
+      "reason": "definitions and tests · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 365,
+      "end": 367,
+      "tokens": 214,
+      "reason": "definitions and tests · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 373,
+      "end": 373,
+      "tokens": 132,
+      "reason": "definitions and tests · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 433,
+      "end": 465,
+      "tokens": 458,
+      "reason": "definitions and tests · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 519,
+      "end": 527,
+      "tokens": 252,
+      "reason": "definitions and tests · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 575,
+      "end": 585,
+      "tokens": 235,
+      "reason": "definitions and tests · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 611,
+      "end": 617,
+      "tokens": 115,
+      "reason": "definitions and tests · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 467,
+      "end": 471,
+      "tokens": 105,
+      "reason": "case evidence and exceptions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 821,
+      "end": 827,
+      "tokens": 309,
+      "reason": "case evidence and exceptions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 967,
+      "end": 975,
+      "tokens": 508,
+      "reason": "case evidence and exceptions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 1594,
+      "end": 1598,
+      "tokens": 305,
+      "reason": "case evidence and exceptions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 1646,
+      "end": 1650,
+      "tokens": 305,
+      "reason": "case evidence and exceptions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 2176,
+      "end": 2197,
+      "tokens": 694,
+      "reason": "case evidence and exceptions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 2283,
+      "end": 2295,
+      "tokens": 698,
+      "reason": "case evidence and exceptions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 2325,
+      "end": 2329,
+      "tokens": 305,
+      "reason": "case evidence and exceptions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 2398,
+      "end": 2408,
+      "tokens": 602,
+      "reason": "case evidence and exceptions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 2778,
+      "end": 2788,
+      "tokens": 610,
+      "reason": "case evidence and exceptions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 3209,
+      "end": 3213,
+      "tokens": 305,
+      "reason": "case evidence and exceptions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 3318,
+      "end": 3326,
+      "tokens": 410,
+      "reason": "case evidence and exceptions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 3634,
+      "end": 3642,
+      "tokens": 389,
+      "reason": "case evidence and exceptions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 3930,
+      "end": 3940,
+      "tokens": 15,
+      "reason": "case evidence and exceptions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 2182,
+      "end": 2182,
+      "tokens": 234,
+      "reason": "verification",
+      "question": "What do the counts mean and can the components be ranked?",
+      "resolution": "Distinguish mixed decisions and varying weights. Compare Table 8 footnote on uncertainty."
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 2329,
+      "end": 2329,
+      "tokens": 205,
+      "reason": "verification",
+      "question": "What do the counts mean and can the components be ranked?",
+      "resolution": "Distinguish mixed decisions and varying weights. Compare Table 8 footnote on uncertainty."
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 2333,
+      "end": 2340,
+      "tokens": 65,
+      "reason": "numerical qualification and independent checks · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 2362,
+      "end": 2368,
+      "tokens": 376,
+      "reason": "numerical qualification and independent checks · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 2770,
+      "end": 2774,
+      "tokens": 282,
+      "reason": "numerical qualification and independent checks · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 3738,
+      "end": 3758,
+      "tokens": 771,
+      "reason": "numerical qualification and independent checks · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 3798,
+      "end": 3804,
+      "tokens": 220,
+      "reason": "numerical qualification and independent checks · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 2348,
+      "end": 2358,
+      "tokens": 399,
+      "reason": "unexpected classifications and leverage · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 2372,
+      "end": 2380,
+      "tokens": 330,
+      "reason": "unexpected classifications and leverage · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 3103,
+      "end": 3115,
+      "tokens": 451,
+      "reason": "unexpected classifications and leverage · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 3310,
+      "end": 3314,
+      "tokens": 200,
+      "reason": "unexpected classifications and leverage · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 3647,
+      "end": 3657,
+      "tokens": 348,
+      "reason": "unexpected classifications and leverage · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 2410,
+      "end": 2414,
+      "tokens": 179,
+      "reason": "coding caveat and policy · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 3778,
+      "end": 3794,
+      "tokens": 818,
+      "reason": "coding caveat and policy · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 1596,
+      "end": 1596,
+      "tokens": 223,
+      "reason": "verification",
+      "question": "Did reduced Egyptian pressure guarantee lasting cooperation?",
+      "resolution": "No. Recovery through the US made separate diplomacy possible, undermining that coalition."
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1,
+      "end": 117,
+      "tokens": 1811,
+      "reason": "structure",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 252,
+      "end": 278,
+      "tokens": 1434,
+      "reason": "commitment and compliance · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 509,
+      "end": 515,
+      "tokens": 441,
+      "reason": "commitment and compliance · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 553,
+      "end": 567,
+      "tokens": 828,
+      "reason": "commitment and compliance · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 605,
+      "end": 613,
+      "tokens": 403,
+      "reason": "commitment and compliance · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 647,
+      "end": 661,
+      "tokens": 779,
+      "reason": "commitment and compliance · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 681,
+      "end": 711,
+      "tokens": 1754,
+      "reason": "commitment and compliance · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 745,
+      "end": 759,
+      "tokens": 883,
+      "reason": "commitment and compliance · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 583,
+      "end": 583,
+      "tokens": 51,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 587,
+      "end": 587,
+      "tokens": 48,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 589,
+      "end": 589,
+      "tokens": 55,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 593,
+      "end": 593,
+      "tokens": 55,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 601,
+      "end": 601,
+      "tokens": 27,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 864,
+      "end": 864,
+      "tokens": 55,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 878,
+      "end": 878,
+      "tokens": 21,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 968,
+      "end": 968,
+      "tokens": 55,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1071,
+      "end": 1071,
+      "tokens": 55,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1075,
+      "end": 1075,
+      "tokens": 55,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1081,
+      "end": 1081,
+      "tokens": 55,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1083,
+      "end": 1083,
+      "tokens": 11,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1089,
+      "end": 1089,
+      "tokens": 55,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1177,
+      "end": 1177,
+      "tokens": 45,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1179,
+      "end": 1179,
+      "tokens": 55,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1181,
+      "end": 1181,
+      "tokens": 55,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1183,
+      "end": 1183,
+      "tokens": 55,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1185,
+      "end": 1185,
+      "tokens": 55,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1502,
+      "end": 1502,
+      "tokens": 55,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1504,
+      "end": 1504,
+      "tokens": 55,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1508,
+      "end": 1508,
+      "tokens": 55,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1512,
+      "end": 1512,
+      "tokens": 55,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1520,
+      "end": 1520,
+      "tokens": 42,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1689,
+      "end": 1689,
+      "tokens": 48,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1695,
+      "end": 1695,
+      "tokens": 25,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1697,
+      "end": 1697,
+      "tokens": 51,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1699,
+      "end": 1699,
+      "tokens": 14,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1759,
+      "end": 1759,
+      "tokens": 55,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1761,
+      "end": 1761,
+      "tokens": 48,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1767,
+      "end": 1767,
+      "tokens": 55,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1916,
+      "end": 1916,
+      "tokens": 28,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1920,
+      "end": 1920,
+      "tokens": 55,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1922,
+      "end": 1922,
+      "tokens": 55,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1924,
+      "end": 1924,
+      "tokens": 55,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1926,
+      "end": 1926,
+      "tokens": 55,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1948,
+      "end": 1948,
+      "tokens": 53,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1950,
+      "end": 1950,
+      "tokens": 55,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1958,
+      "end": 1958,
+      "tokens": 55,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1960,
+      "end": 1960,
+      "tokens": 23,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 2049,
+      "end": 2049,
+      "tokens": 17,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 2055,
+      "end": 2055,
+      "tokens": 28,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 2057,
+      "end": 2057,
+      "tokens": 48,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 2059,
+      "end": 2059,
+      "tokens": 55,
+      "reason": "signals, risk and ending conflict · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 711,
+      "end": 711,
+      "tokens": 318,
+      "reason": "verification",
+      "question": "Does Cuba exemplify both deterrence and compellence?",
+      "resolution": "Distinguish stopping the ships and causing dismantlement."
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1607,
+      "end": 1621,
+      "tokens": 603,
+      "reason": "unanticipated conditions and examples · excerpts",
+      "question": "What can go wrong with a pause or with waiting?",
+      "resolution": "Each side can fear the other will move and uncertainty can persist during a pause."
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1522,
+      "end": 1526,
+      "tokens": 226,
+      "reason": "unanticipated conditions and examples · excerpts",
+      "question": "What can go wrong with a pause or with waiting?",
+      "resolution": "Each side can fear the other will move and uncertainty can persist during a pause."
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1701,
+      "end": 1707,
+      "tokens": 301,
+      "reason": "unanticipated conditions and examples · excerpts",
+      "question": "What can go wrong with a pause or with waiting?",
+      "resolution": "Each side can fear the other will move and uncertainty can persist during a pause."
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 868,
+      "end": 872,
+      "tokens": 226,
+      "reason": "unanticipated conditions and examples · excerpts",
+      "question": "What can go wrong with a pause or with waiting?",
+      "resolution": "Each side can fear the other will move and uncertainty can persist during a pause."
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1269,
+      "end": 1275,
+      "tokens": 235,
+      "reason": "unanticipated conditions and examples · excerpts",
+      "question": "What can go wrong with a pause or with waiting?",
+      "resolution": "Each side can fear the other will move and uncertainty can persist during a pause."
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 864,
+      "end": 864,
+      "tokens": 272,
+      "reason": "verification",
+      "question": "Why is instability different from a credible deliberate decision?",
+      "resolution": "Loss of control can become part of a threat. Initial safety does not ensure safety during mobilization."
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1699,
+      "end": 1699,
+      "tokens": 208,
+      "reason": "verification",
+      "question": "Why is instability different from a credible deliberate decision?",
+      "resolution": "Loss of control can become part of a threat. Initial safety does not ensure safety during mobilization."
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 615,
+      "end": 627,
+      "tokens": 414,
+      "reason": "reputation and closing conditions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 639,
+      "end": 645,
+      "tokens": 236,
+      "reason": "reputation and closing conditions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1073,
+      "end": 1073,
+      "tokens": 59,
+      "reason": "reputation and closing conditions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 1566,
+      "end": 1576,
+      "tokens": 355,
+      "reason": "reputation and closing conditions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "schelling-arms-and-influence",
+      "start": 2002,
+      "end": 2008,
+      "tokens": 236,
+      "reason": "reputation and closing conditions · excerpts",
+      "question": "",
+      "resolution": ""
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 1646,
+      "end": 1646,
+      "tokens": 164,
+      "reason": "verification",
+      "question": "What kind of assistance did the Jordanian case represent?",
+      "resolution": "A preference for Hussein and support during the Syrian intervention. The episode does not establish a permanent alliance."
+    },
+    {
+      "source": "walt-origins-of-alliances",
+      "start": 1648,
+      "end": 1648,
+      "tokens": 160,
+      "reason": "verification",
+      "question": "What kind of assistance did the Jordanian case represent?",
+      "resolution": "A preference for Hussein and support during the Syrian intervention. The episode does not establish a permanent alliance."
+    },
+    {
+      "source": "bradford-digital-empires",
+      "start": 1756,
+      "end": 1760,
+      "tokens": 639,
+      "reason": "verification",
+      "question": "Does infrastructure dependence entail an authoritarian outcome?",
+      "resolution": "No. The account explicitly makes the relationship contingent."
+    }
+  ],
+  "method": "Inclusive line coordinates in the linked Markdown by source hash. A line counts once even for a targeted sentence or fragment. Tokens are script-density estimates on the displayed text, including targeted excerpt fragments, excluding navigation probes and original edition spot checks."
+}

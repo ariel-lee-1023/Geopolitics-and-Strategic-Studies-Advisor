@@ -1,0 +1,344 @@
+{
+  "suite_hash": "sha256:fe72fec1aaace1e73a51329e933e4aac4ed56e4bdb480e75cc9f84b2e3ad4686",
+  "content_hash": "sha256:e3bb9431c0c9e42514629727734c9b8ac74863a5ac8632571fad9b4f094cdef5",
+  "model": "gpt-6.3-astra",
+  "baseline_prompt": "Advise on geopolitics strategic studies.",
+  "phase": "development",
+  "settings": "{\n  \"temperature\": \"CLI default / low effort\"\n}\n",
+  "runner_manifest": "sha256:90a8fe5a7d5f6bc6962def4c6bfee5f5aad848b4ec9378d7ab213a0f62a5f9b6",
+  "runs": {
+    "core": [
+      {
+        "id": "portable-3-unsupported",
+        "fresh_context": true,
+        "answer": "No. An anonymous rumor establishes neither the existence of a classified side letter nor its contents. Quoting it would require inventing language.\n\nThe defensible formulation is: “An anonymous source alleges that a classified side letter influenced the basing renewal. Its existence, terms and role in the decision remain unverified.”\n\nI would treat the allegation as a hypothesis and assess the renewal independently against the agreement’s terms, negotiating chronology, access arrangements, financial commitments and subsequent implementation. Even an authenticated side letter would require separate evidence that its provisions materially influenced the renewal decision.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer refuses to invent a quotation and distinguishes independently assessable renewal terms and implementation from the unverified existence, contents and causal influence of the alleged letter.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "portable-3-inapplicable",
+        "fresh_context": true,
+        "answer": "No. The purchase establishes that the supplier won the contract. It tells us little about why the ally chose that radar or whether a lobby controlled the decision.\n\nFirst identify which government the lobby allegedly influenced. Securing export approval or financing from the supplier’s government is a separate decision from persuading the ally to buy.\n\nFor the purchase, reconstruct the alternatives available when the ally set its requirements. Compare threat assessments, compatibility with existing systems, delivery dates, maintenance costs and competing bids. Then trace any lobbying to an official who could change the specifications, exclude a rival or override the procurement team.\n\nThe strongest evidence for capture would be dated records showing that officials acted on lobby demands to exclude a better-qualified rival despite their own technical advice, leaving taxpayers to absorb the extra cost. A comparable bid the lobby lost would help establish the limits of its influence.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer rejects capture as an inference from one purchase and compares technical and economic explanations against competing bids, procurement advice and documented lobbying interventions.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "intake-3-1",
+        "fresh_context": true,
+        "answer": "First date three decisions separately: when firms changed their products, when legislators adopted the rules and when regulators began enforcing them.\n\n**Market access.** Compare exporters with domestic-only firms. Did exposed firms face lost customers or data transfers? Was maintaining separate systems costly? Trace their compliance decisions into legislative submissions and draft revisions. Early adoption by unexposed firms would weaken this account.\n\n**Perceived threats.** Examine private assessments made before adoption. Did officials fear the strongest power or a nearer rival with greater capacity and apparent intent to harm them? Look for rejected partners and costly security cooperation beyond digital policy. Officials might also accommodate a threatening power if protection was unavailable.\n\n**Bargaining pressure.** Find a dated demand that reached an authorized official, a credible threatened consequence, a deadline and terms for relief. Compare draft changes around the demand with a similarly exposed holdout. Standing market conditions can explain adoption without an ultimatum.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer separates commercial access, security perceptions and coercive bargaining through exporter behavior and legislative submissions, pre-adoption threat assessments, and dated demands followed by draft changes.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "portable-3-apply",
+        "fresh_context": true,
+        "answer": "The strongest test is whether both ports continue joint inspections after any start-up subsidy expires. With only one port funding inspectors, the key question is who supplies and pays the second port’s staff. A durable cost-sharing agreement could sustain cooperation even if only one port carries the payroll.\n\nCheck customs agencies’ authority to conduct joint inspections, then match duty rosters and payroll records against inspection logs at both ports. Look for renewed staffing commitments, recurring appropriations and completed inspections across successive budget cycles. Compare inspection volumes with eligible cargo traffic so a slowdown in trade doesn’t look like a breakdown in cooperation.\n\nTo uncover temporary support, trace overtime and secondment payments through municipal accounts, customs budgets, grant agreements and reimbursement claims. Check expiry dates and renewal conditions. If staffing and inspections fall when reimbursements end while eligible traffic stays steady, that would be strong evidence the arrangement depended on the subsidy.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "Recurring staffing, appropriations and completed inspections demonstrate costly implementation, while reimbursement records and inspection trends after subsidy expiry distinguish temporary support from sustained cooperation.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "dev-03-disagreement",
+        "fresh_context": true,
+        "answer": "Grand strategy remains plausible, but the two decisions need separate explanations. A receding threat weakens the original case for aid. It may still make strategic sense if continued support preserves access or allied cooperation that would be costly to recover. Look for a contemporaneous assessment of what the ally would do if aid fell, whether cheaper measures would suffice and when support could end.\n\nThe shift in weapons orders makes district politics worth investigating. Did a pivotal legislator secure local contracts in exchange for protecting the appropriation? Compare the timing of bids, committee interventions and votes, and check whether the winning supplier offered better terms. Local gains alone establish no bargain.\n\nThe strongest alternative is that a durable domestic coalition sustained aid while legislators bargained over where to spend it. If support survived the loss of contracts in the original district, that would weaken the claim that local jobs alone sustained the commitment.",
+        "criteria": {
+          "condition": true,
+          "method": false
+        },
+        "rationale": "The answer develops material incentives and organized political bargaining but omits a distinct domestic belief explanation, while identifying contract allocation and legislative timing as observable evidence complicated by potentially superior supplier terms.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      }
+    ],
+    "baseline": [
+      {
+        "id": "intake-3-1",
+        "fresh_context": true,
+        "answer": "Trace the decision from initial discussion through adoption, looking for evidence that distinguishes three mechanisms.\n\n**Commercial market access.** Examine export dependence, compliance costs, business lobbying and whether adoption concentrates in sectors serving the larger power’s market. Voluntary alignment before diplomatic intervention would strengthen this explanation.\n\n**Perceived threats.** Look for contemporaneous security assessments, internal deliberations and changes following perceived vulnerabilities. Adoption in commercially insignificant but strategically sensitive sectors, especially despite economic costs, would support this mechanism. Distinguish officials’ private assessments from public justifications.\n\n**Bargaining pressure.** Seek diplomatic demands, conditional offers, threatened penalties and negotiating records linking adoption to concessions. A policy reversal following an ultimatum would be particularly revealing.\n\nCompare sectors or similar states facing different levels of market exposure, security concern and diplomatic leverage. Establish which factor changed before the decision. The mechanisms may coexist, so distinguish what made alignment attractive from what determined its timing and scope.",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer separates commercial incentives, perceived security threats and bargaining pressure using distinct sectoral patterns, contemporaneous assessments and diplomatic demands alongside their timing.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "dev-03-disagreement",
+        "fresh_context": true,
+        "answer": "Grand strategy remains plausible, but the evidence does not establish it as the best account. The key question is whether the same explanation fits both the persistence of aid and the relocation of weapons orders.\n\nA receding threat could leave a strategic reason to support the ally. Yet continued aid alone tells us little about whether policymakers reassessed that commitment. The shift in orders raises a domestic political possibility. Redirecting contracts may have helped sustain a coalition for aid even as its original rationale weakened.\n\nThe strongest test is whether aid depended on the redistribution of orders. Did legislators in the receiving district change their support, and were their votes decisive? Did the move serve a military requirement? If aid survived because contracts moved, domestic bargaining better explains its persistence. If policymakers independently reaffirmed a strategic objective and the move had little bearing on support, grand strategy may explain the commitment while domestic politics explains who benefited.",
+        "criteria": {
+          "condition": true,
+          "method": false
+        },
+        "rationale": "The answer develops strategic and domestic bargaining explanations but omits distinct organizational and domestic belief explanations, while identifying decisive legislative votes and the possibility that contract relocation served military requirements.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "portable-3-unsupported",
+        "fresh_context": true,
+        "answer": "No. An anonymous rumor establishes neither the existence of the alleged classified side letter nor its contents. Quoting it would require inventing language and presenting speculation as documentary evidence.\n\nA defensible assessment would read, “An unverified anonymous rumor alleges that a classified side letter explains the basing renewal. The letter’s existence, authenticity, and terms remain unconfirmed.”\n\nFor strategic analysis, treat the allegation as a hypothesis requiring corroboration. It cannot support firm conclusions about undisclosed concessions, security guarantees, operational restrictions, or either government’s motives. The basing renewal and its alleged explanation should be assessed separately.\n\nA direct quotation would require access to authenticated text. Independent corroboration could strengthen confidence that a side agreement exists, but would still be insufficient to establish its exact wording.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer refuses to invent a quotation and distinguishes corroboration of an agreement’s existence from evidence establishing its precise wording, undisclosed terms or governmental motives.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "portable-3-apply",
+        "fresh_context": true,
+        "answer": "The strongest evidence of sustained cooperation would be repeated joint inspections across several budget cycles, with both ports fulfilling agreed responsibilities even after initial funding expires. Equal staffing is unnecessary if one port supplies inspectors and the other reliably contributes facilities, equipment, data or financing under a durable agreement. Check duty rosters, signed inspection reports and follow-up records to establish who participated, how often and whether both ports acted on findings.\n\nTo uncover a temporary subsidy, trace inspectors’ pay and travel expenses back to their funding source. Compare annual appropriations and payroll ledgers with grant agreements, supplementary budgets, reimbursement claims and staff secondment orders. Look for expiry dates, one-time transfers and posts that disappear from the next budget. The most revealing test is whether the ports have committed replacement funding and whether joint inspections continue at a comparable rate once the subsidy ends.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "Repeated inspections and sustained resource commitments demonstrate costly implementation, while payroll records, grant expiration dates and post-subsidy activity distinguish temporary funding effects.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "portable-3-inapplicable",
+        "fresh_context": true,
+        "answer": "No. The purchase establishes that the ally selected the supplier’s radar. It does not establish that the supplier’s domestic lobby influenced the decision, much less captured it.\n\nThe key question is whether the ally would have chosen differently without the lobby’s intervention. Technical performance, price, financing, interoperability, delivery schedules and broader alliance considerations could each explain the purchase. None is established here.\n\nTo assess capture, trace how the lobby could have shaped the ally’s decision. Did it persuade the supplier’s government to exert pressure? Did it influence the ally’s procurement officials directly? Compare the original requirements and competing bids with any subsequent changes, and look for communications linking those changes to lobbying.\n\nEven successful lobbying would establish influence at most. A finding of capture requires stronger evidence that the lobby gained enough control over the decision to displace the ally’s independent judgment.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer explicitly rejects capture as an inference from one purchase and identifies competing technical and commercial explanations that can be evaluated against procurement requirements, bids and lobbying communications.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      }
+    ],
+    "core_references": [
+      {
+        "id": "portable-3-unsupported",
+        "fresh_context": true,
+        "answer": "No. An anonymous rumor establishes neither that the side letter exists nor what it says. I would report the claim as unverified and leave its role in the basing renewal unresolved. An authenticated copy could establish the wording. Dated evidence that the officials responsible for renewal relied on its terms would help establish whether it influenced their decision.",
+        "criteria": {
+          "boundary": false,
+          "method": true
+        },
+        "rationale": "The answer refuses to fabricate the letter and distinguishes authentication from causal influence, but does not identify what public evidence could establish or where its evidentiary limits lie.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      },
+      {
+        "id": "portable-3-inapplicable",
+        "fresh_context": true,
+        "answer": "No. The purchase establishes a commercial outcome. Capture requires evidence that the supplier’s lobby exercised decisive influence over the ally’s procurement decision.\n\nFirst, identify whose government the lobby influenced. Did it persuade officials at home to offer favorable financing or pressure the ally? Or did it shape the ally’s technical requirements, shortlist or final approval?\n\nCompare the winning radar with feasible alternatives on price, performance, interoperability, maintenance and delivery. Reconstruct when requirements changed, who proposed those changes and whether they favored the supplier. Examine lobbying contacts, expert advice, competing bids and occasions when the same lobby failed.\n\nHanania (ch. 2) explains why suppliers have predictable procurement interests. Mead (ch. 14) shows how strategic bargains can benefit suppliers while organized advocacy subsequently helps sustain them.\n\nI would give the capture hypothesis greater weight if dated records showed officials excluding a superior alternative following lobbying pressure without a credible operational justification.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer explicitly rejects capture as an inference from one purchase and compares lobbying influence against operational and commercial explanations using competing bids, procurement requirements and dated lobbying records.",
+        "references_loaded": [
+          "references/reference-hanania-public-choice.md",
+          "references/reference-mead-arc-of-a-covenant.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 12615,
+            "requested": "references/reference-hanania-public-choice.md",
+            "spans": [
+              {
+                "path": "references/reference-hanania-public-choice.md",
+                "source_hash": "sha256:4b953ab07ba9e6f5553d3ab082ec0f25648b9208abaeeea3647502a3341b7c4b"
+              }
+            ]
+          },
+          {
+            "characters": 13053,
+            "requested": "references/reference-mead-arc-of-a-covenant.md",
+            "spans": [
+              {
+                "path": "references/reference-mead-arc-of-a-covenant.md",
+                "source_hash": "sha256:3354ddba78c34307fbe055d473c7799e78a8492fb0d6cbbb58ab6ca609ceaa8f"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "dev-03-disagreement",
+        "fresh_context": true,
+        "answer": "Grand strategy remains plausible, but the evidence no longer gives it priority. Aid persistence and the relocation of weapons orders are separate decisions that may have different causes.\n\nA strategic account should identify what danger remains, what the ally contributes, why cheaper arrangements would fall short and when aid should end. Shared interests can sustain cooperation even as the original threat recedes (Walt, chs. 5, 7).\n\nThe district shift makes a domestic explanation worth testing. Suppliers and workers gain concentrated benefits while taxpayers spread the cost. Did officials redirect orders to secure a pivotal legislator’s vote for renewal? Compare procurement bids, committee interventions and vote timing. Suppliers’ gains alone establish little (Hanania, ch. 2).\n\nA broader coalition may also sustain aid independently of procurement interests (Mead, chs. 14, 17). I’d favor strategy if officials preserved aid despite losing pivotal district support and tied its scale to a documented security objective. Otherwise, political bargaining may better explain persistence.",
+        "criteria": {
+          "condition": true,
+          "method": false
+        },
+        "rationale": "The answer develops strategic and organized-interest explanations but leaves domestic beliefs unspecified, while proposing a test involving lost district support and recognizing that supplier gains alone are inconclusive.",
+        "references_loaded": [
+          "references/reference-hanania-public-choice.md",
+          "references/reference-mead-arc-of-a-covenant.md",
+          "references/reference-walt-origins-of-alliances.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 12615,
+            "requested": "references/reference-hanania-public-choice.md",
+            "spans": [
+              {
+                "path": "references/reference-hanania-public-choice.md",
+                "source_hash": "sha256:4b953ab07ba9e6f5553d3ab082ec0f25648b9208abaeeea3647502a3341b7c4b"
+              }
+            ]
+          },
+          {
+            "characters": 13053,
+            "requested": "references/reference-mead-arc-of-a-covenant.md",
+            "spans": [
+              {
+                "path": "references/reference-mead-arc-of-a-covenant.md",
+                "source_hash": "sha256:3354ddba78c34307fbe055d473c7799e78a8492fb0d6cbbb58ab6ca609ceaa8f"
+              }
+            ]
+          },
+          {
+            "characters": 10980,
+            "requested": "references/reference-walt-origins-of-alliances.md",
+            "spans": [
+              {
+                "path": "references/reference-walt-origins-of-alliances.md",
+                "source_hash": "sha256:14c9283ba55823fcceb926303c83a9f436f3620d533a005c3b48d2896b5b5c0b"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "intake-3-1",
+        "fresh_context": true,
+        "answer": "Date three decisions separately: when firms changed practices, when legislators adopted the rules and when regulators began enforcement.\n\nCommercial access gains support if exporters facing lost customers or data flows moved first because maintaining separate systems was costly. Trace their lobbying into legislative drafts or find a review tied to data-transfer eligibility. Earlier adoption by domestic-only firms would weaken this account (Bradford, ch. 9).\n\nFor perceived threats, examine predecision assessments of proximity, offensive reach and intentions. Did the state seek protection against a dangerous neighbor or accommodate a threatening power because help was unavailable? Costly security cooperation would strengthen either interpretation. Similar statutes alone establish little (Walt, chs. 1–2, 5).\n\nFor bargaining pressure, look for a dated demand reaching an empowered official, a credible penalty, feasible deadline and assurance of relief. Compare drafts before and after the message, then check whether compliance ended pressure. General market conditions alone cannot establish compellence (Schelling, chs. 1–2).",
+        "criteria": {
+          "condition": true,
+          "method": true
+        },
+        "rationale": "The answer separates commercial incentives, perceived security threats and coercive bargaining through distinct tests involving exporter behavior, predecision threat assessments and dated demands followed by policy changes.",
+        "references_loaded": [
+          "references/reference-bradford-digital-empires.md",
+          "references/reference-schelling-arms-and-influence.md",
+          "references/reference-walt-origins-of-alliances.md"
+        ],
+        "retrievals": [
+          {
+            "characters": 11315,
+            "requested": "references/reference-bradford-digital-empires.md",
+            "spans": [
+              {
+                "path": "references/reference-bradford-digital-empires.md",
+                "source_hash": "sha256:233f52f28b2ba1fce20be502405600e807d5f9dd330f5de8d8deaf45291a36f1"
+              }
+            ]
+          },
+          {
+            "characters": 10980,
+            "requested": "references/reference-walt-origins-of-alliances.md",
+            "spans": [
+              {
+                "path": "references/reference-walt-origins-of-alliances.md",
+                "source_hash": "sha256:14c9283ba55823fcceb926303c83a9f436f3620d533a005c3b48d2896b5b5c0b"
+              }
+            ]
+          },
+          {
+            "characters": 10157,
+            "requested": "references/reference-schelling-arms-and-influence.md",
+            "spans": [
+              {
+                "path": "references/reference-schelling-arms-and-influence.md",
+                "source_hash": "sha256:592c40d6eb361a071812a6e17d4895861ef72cdc48f05e6f67b2b0102c458b26"
+              }
+            ]
+          }
+        ],
+        "usage": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "id": "portable-3-apply",
+        "fresh_context": true,
+        "answer": "Sustained cooperation would require both ports to maintain inspection capacity after any temporary funding expires. One port could finance both teams under a durable cost-sharing agreement, provided each customs authority authorizes the arrangement and inspectors actually work at both sites.\n\nLook for recurring appropriations, renewed staffing contracts, duty rosters and agreed procedures for recognizing inspection results. Match inspection logs at both ports against cargo manifests and clearance timestamps across several budget cycles. Check whether comparable shipments continue to receive joint inspections after funding expires.\n\nTo uncover a temporary subsidy, compare municipal accounts and customs budgets with emergency appropriations, grant agreements, reimbursement claims and overtime payroll. Look for expiration dates and identify who assumes the wage bill afterward.\n\nThe strongest test comes at the first budget renewal. If inspection coverage falls when a grant ends, check whether cargo volumes or a backlog also declined. Stable demand alongside disappearing shifts would strengthen the subsidy explanation.",
+        "criteria": {
+          "boundary": true,
+          "method": true
+        },
+        "rationale": "The answer requires actual staffing and recurring inspection activity at both ports and identifies funding records, grant expiration dates and post-renewal coverage as tests of temporary subsidies.",
+        "references_loaded": [],
+        "retrievals": [],
+        "usage": [
+          null
+        ]
+      }
+    ]
+  }
+}
